@@ -9,21 +9,21 @@ However, Hubot is not bound to any test framework.  There's a `make test` comman
 
 The [Google Image tests](https://github.com/github/hubot/blob/master/test/google_images_test.coffee) are a great simple example.  First, let's load up the test harness:
 
-```coffee
+```coffeescript
 Tests  = require('./tests')
 assert = require 'assert' # assert ftw
 ```
 
 Now, we can load the script we're testing into the Helper bot, a custom Hubot for tests.  
 
-```coffee
+```coffeescript
 helper = Tests.helper()
 require('../src/hubot/scripts/google-images') helper
 ```
 
 We don't actually want our tests to hit Google Images, so we mock it.  The Danger Room spins up an http server, and lets you mock the response for the script.
 
-```coffee
+```coffeescript
 danger = Tests.danger helper, (req, res, url) ->
   res.writeHead 200
   res.end JSON.stringify(
@@ -37,7 +37,7 @@ The `req` and `res` values are from http.createServer.  If you need to, you can 
 
 Now, we write the tests:
 
-```coffee
+```coffeescript
 mu    = "http://mustachify.me/?src="
 tests = [
   (msg) -> assert.equal "#{mu}(foo)#.png", msg
@@ -53,7 +53,7 @@ tests = [
 
 Each of these callbacks is called whenever the Helper bot sends a message.  If Helper is sending multiple messages, they will be available in the same callback:
 
-```coffee
+```coffeescript
 (msg1, msg2, msg3) -> ...
 ```
 
@@ -61,7 +61,7 @@ Our example tests are simple because the `imageMe()` logic is simple.  We're rel
 
 Our last step is to actually run the test harness:
 
-```coffee
+```coffeescript
 danger.start tests, ->
   helper.receive 'helper: stache me foo'
   helper.receive 'helper: stache foo'

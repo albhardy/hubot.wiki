@@ -47,7 +47,7 @@ This one is simple enough, if you login to Campfire with 'domain.campfirenow.com
 2. 'heroku config:add HUBOT_CAMPFIRE_ROOMS="10,123"' Replace the '10' and '123' with your Campfire rooms.
 3. 'heroku config:add HUBOT_CAMPFIRE_ACCOUNT="domain"' Replace 'domain' with your Campfire subdomain.
 
-h2. Well done. Hubot is now installed on Heroku.
+## Well done. Hubot is now installed on Heroku.
 
 You may, from time to time, need to see what's going wrong with your bot. Simple run 'hubot logs' to see your most recent log entries.
 

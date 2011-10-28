@@ -4,6 +4,14 @@ I'm running Hubot on Heroku and didn't understand how to get it setup when I fir
 
 Although I'm running Mac OS X Lion - I'm not going to install node etc. I don't want to test or develop Hubot locally. I just want to do the base minimum to get it going.
 
+## Before you start...
+
+You should have the following installed and setup.
+
+1. [Ruby](http://www.ruby-lang.org/en/)
+2. [Heroku Gem](http://devcenter.heroku.com/articles/heroku-command)
+3. [Git](http://git-scm.com/download)
+
 ## Get the latest version of Hubot 
 
 1. Visit https://github.com/github/hubot/downloads and choose the latest package.

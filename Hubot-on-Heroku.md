@@ -30,7 +30,8 @@ You should have the following installed and setup.
 2. Push git files to heroku `git push heroku master`
 3. Setup the workers `heroku ps:scale app=1`
 4. Add redis addon `heroku addons:add redistogo:nano`*
-  * This requires a verified heroku account.
+
+      \* This requires a verified heroku account.
 
 ## Configuration
 

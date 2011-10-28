@@ -14,6 +14,7 @@ Although I'm running Mac OS X Lion - I'm not going to install node etc. I don't 
 
 1. Once in the ~/Downloads/hubot folder within Terminal run `git init`
 2. Add all files to the git repo `git add .`
+3. Commit the files into the git repo `git commit -m "Initial commit"`
 
 ## Come in Heroku.
 

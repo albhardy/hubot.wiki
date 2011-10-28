@@ -8,7 +8,7 @@ Although I'm running Mac OS X Lion - I'm not going to install node etc. I don't 
 
 1. Visit https://github.com/github/hubot/downloads and choose the latest package.
 2. Un-tar the package within your Download folder.
-3. Open the downloaded folder in Terminal 'cd ~/Downloads/hubot`
+3. Open the downloaded folder in Terminal `cd ~/Downloads/hubot`
 
 ## Git, Go.
 

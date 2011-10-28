@@ -8,19 +8,19 @@ Although I'm running Mac OS X Lion - I'm not going to install node etc. I don't 
 
 1. Visit https://github.com/github/hubot/downloads and choose the latest package.
 2. Un-tar the package within your Download folder.
-3. Open the downloaded folder in Terminal 'cd ~/Downloads/hubot'
+3. Open the downloaded folder in Terminal 'cd ~/Downloads/hubot`
 
 ## Git, Go.
 
-1. Once in the ~/Downloads/hubot folder within Terminal run 'git init'
-2. Add all files to the git repo 'git add .'
+1. Once in the ~/Downloads/hubot folder within Terminal run `git init`
+2. Add all files to the git repo `git add .`
 
 ## Come in Heroku.
 
-1. Create the heroku app 'heroku create --stack cedar'
-2. Push git files to heroku 'git push heroku master'
-3. Setup the workers 'heroku ps:scale app=1'
-4. Add redid addon ' heroku addons:add redistogo:nano'
+1. Create the heroku app `heroku create --stack cedar`
+2. Push git files to heroku `git push heroku master`
+3. Setup the workers `heroku ps:scale app=1`
+4. Add redid addon `heroku addons:add redistogo:nano`
 
 ## Configuration
 
@@ -43,13 +43,13 @@ This one is simple enough, if you login to Campfire with 'domain.campfirenow.com
 
 ### Give Heroku your settings.
 
-1. 'heroku config:add HUBOT_CAMPFIRE_TOKEN="..."' Replace the '...' with your Hubot API token.
-2. 'heroku config:add HUBOT_CAMPFIRE_ROOMS="10,123"' Replace the '10' and '123' with your Campfire rooms.
-3. 'heroku config:add HUBOT_CAMPFIRE_ACCOUNT="domain"' Replace 'domain' with your Campfire subdomain.
+1. `heroku config:add HUBOT_CAMPFIRE_TOKEN="..."` Replace the '...' with your Hubot API token.
+2. `heroku config:add HUBOT_CAMPFIRE_ROOMS="10,123"` Replace the '10' and '123' with your Campfire rooms.
+3. `heroku config:add HUBOT_CAMPFIRE_ACCOUNT="domain"` Replace 'domain' with your Campfire subdomain.
 
 ## Well done. Hubot is now installed on Heroku.
 
-You may, from time to time, need to see what's going wrong with your bot. Simple run 'hubot logs' to see your most recent log entries.
+You may, from time to time, need to see what's going wrong with your bot. Simple run `hubot logs` to see your most recent log entries.
 
-It may also be useful to restart the Heroku stack, to do this run 'heroku restart'.
+It may also be useful to restart the Heroku stack, to do this run `heroku restart`.
 

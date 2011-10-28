@@ -44,9 +44,9 @@ This one is simple enough, if you login to Campfire with 'domain.campfirenow.com
 
 ### Give Heroku your settings.
 
-1. `heroku config:add HUBOT_CAMPFIRE_TOKEN="..."` Replace the '...' with your Hubot API token.
-2. `heroku config:add HUBOT_CAMPFIRE_ROOMS="10,123"` Replace the '10' and '123' with your Campfire rooms.
-3. `heroku config:add HUBOT_CAMPFIRE_ACCOUNT="domain"` Replace 'domain' with your Campfire subdomain.
+1. `heroku config:add HUBOT_CAMPFIRE_TOKEN="..."` Replace the `...` with your Hubot API token.
+2. `heroku config:add HUBOT_CAMPFIRE_ROOMS="10,123"` Replace the `10` and `123` with your Campfire rooms.
+3. `heroku config:add HUBOT_CAMPFIRE_ACCOUNT="domain"` Replace `domain` with your Campfire subdomain.
 
 ## Well done. Hubot is now installed on Heroku.
 

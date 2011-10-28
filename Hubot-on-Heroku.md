@@ -54,3 +54,7 @@ You may, from time to time, need to see what's going wrong with your bot. Simple
 
 It may also be useful to restart the Heroku stack, to do this run `heroku restart`.
 
+### Heroku Configuration tip
+
+If you have added the config settings to Heroku via Terminal and you want to double-check that you've added the correctly run `heroku config` in Terminal to display all of your settings.
+

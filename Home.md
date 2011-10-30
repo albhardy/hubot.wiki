@@ -5,7 +5,7 @@
 
 ## Hubot Adapters
 
-* Campfire
+* [Campfire](https://github.com/github/hubot/wiki/Adapter:-Campfire)
 * Email
 * GroupMe
 * HipChat

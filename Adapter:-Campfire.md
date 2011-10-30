@@ -4,7 +4,9 @@
 
 First you will need a Campfire account, you can sign up for [a free account](https://signup.37signals.com/campfire/free/signup/new).
 
-Next you will need to create an account on Campfire for your Hubot and allow it to connect to your rooms. Sign into Campfire with your Hubot's account and click the **My Info** link in the top right. Note down the API token which you will see in a rounded rectangle on the page. Now you need to grab the room IDs of your rooms you want your Hubot to join. From **The Lobby** you can join the rooms and get the room ID which is the number at the end of the URL. Also note down these IDs for later.
+Next you will need to create an account on Campfire for your Hubot and allow it to connect to your rooms.
+
+Sign into Campfire with your Hubot's account and click the **My Info** link in the top right. Note down the API token which you will see in a rounded rectangle on the page. Now you need to grab the room IDs of your rooms you want your Hubot to join. From **The Lobby** you can join the rooms and get the room ID which is the number at the end of the URL. Also note down these IDs for later.
 
 ## Setting Up Environment Variables
 

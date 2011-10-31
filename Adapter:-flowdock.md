@@ -1,4 +1,6 @@
-# Setting Up Environment Variables
+# Flowdock
+
+## Setting Up Environment Variables
 The Flowdock adapter requires only 2 environment variables to be set to able to use it.
 
 * `HUBOT_FLOWDOCK_EMAIL`

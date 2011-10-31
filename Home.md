@@ -7,6 +7,7 @@
 
 * [Campfire](https://github.com/github/hubot/wiki/Adapter:-Campfire)
 * Email
+* [Flowdock](https://github.com/github/hubot/wiki/Adapter:-Flowdock)
 * GroupMe
 * [HipChat](https://github.com/github/hubot/wiki/Adapter:-HipChat)
 * IRC

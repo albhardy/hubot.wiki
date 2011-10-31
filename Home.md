@@ -8,7 +8,7 @@
 * [Campfire](https://github.com/github/hubot/wiki/Adapter:-Campfire)
 * Email
 * GroupMe
-* HipChat
+* [HipChat](https://github.com/github/hubot/wiki/Adapter:-HipChat)
 * IRC
 * Shell
 * Talker

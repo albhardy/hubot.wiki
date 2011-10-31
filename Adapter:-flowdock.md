@@ -17,4 +17,4 @@ The Flowdock adapter requires only 2 environment variables to be set to able to 
 
 ## Deploy Elsewhere
 * `export HUBOT_FLOWDOCK_EMAIL="email@somewhere"`
-* `export HUBOT_FLOWDOCK_EMAIL="password"`
+* `export HUBOT_FLOWDOCK_PASSWORD="password"`

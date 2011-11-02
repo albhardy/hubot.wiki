@@ -16,3 +16,4 @@
 * Twilio
 * Twitter
 * XMPP
+* [Gtalk](https://github.com/github/hubot/wiki/Adapter:-Gtalk)

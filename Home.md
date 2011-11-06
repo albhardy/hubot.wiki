@@ -15,5 +15,5 @@
 * Talker
 * Twilio
 * [Twitter](https://github.com/github/hubot/wiki/Adapter:-Twitter)
-* XMPP
+* [XMPP](https://github.com/github/hubot/wiki/Adapter:-XMPP)
 * [Gtalk](https://github.com/github/hubot/wiki/Adapter:-Gtalk)

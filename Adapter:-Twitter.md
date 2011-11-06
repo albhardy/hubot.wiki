@@ -4,7 +4,7 @@ The Twitter adapter requires oauth so before using install oauth with `npm insta
 
 ## Setting Up Environment Variables
 
-The Twitter adapter needs access to a Twitter application. You can create one at https://dev.twitter.com. After the application has been created you can get your consumer key consumer secret. You can also have Twitter generate access token and access token secret to access the app as the user you created the app under. Finally you need to let your give your app read and write permissions so Hubot can reply to you. You can do this under the settings tab under Application Type.
+The Twitter adapter needs access to a Twitter application. You can create one at https://dev.twitter.com. After the application has been created you can get your consumer key consumer secret. You need to give your app read and write permissions so Hubot can reply to you. You can do this under the settings tab under Application Type. Finally have Twitter generate the access token and access token secret to access the app as the user you created the app under. 
 
 The environment variables needed are:
 

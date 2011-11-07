@@ -13,7 +13,7 @@ The XMPP adapter requires only 3 environment variables to be set to able to use 
 To set these variables on a Hubot deployed to Heroku you can use the following command from the directory of your deployed Hubot.
 
 ```
-heroku config:add HUBOT_XMPP_USERNAME="example@jabber.org" HUBOT_GTALK_PASSWORD="HUBOT_XMPP_PASSWORD" HUBOT_XMPP_ROOMS="room@conf.jabber.org"
+heroku config:add HUBOT_XMPP_USERNAME="example@jabber.org" HUBOT_XMPP_PASSWORD="HUBOT_XMPP_PASSWORD" HUBOT_XMPP_ROOMS="room@conf.jabber.org"
 ```
 
 #### Chatroom with password

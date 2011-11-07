@@ -60,7 +60,7 @@ This one is simple enough, if you login to Campfire with 'domain.campfirenow.com
 
 ## Well done. Hubot is now installed on Heroku.
 
-You may, from time to time, need to see what's going wrong with your bot. Simple run `hubot logs` to see your most recent log entries.
+You may, from time to time, need to see what's going wrong with your bot. Simple run `heroku logs` to see your most recent log entries.
 
 It may also be useful to restart the Heroku stack, to do this run `heroku restart`.
 

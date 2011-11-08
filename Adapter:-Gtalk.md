@@ -34,7 +34,7 @@ To set these variables on a Hubot deployed to a UNIX(-like) operating system you
 # v1.1.9 & v1.1.10
 export HUBOT_GTALK_USERNAME="example@domain.com"
 export HUBOT_GTALK_PASSWORD="account password"
-# As of v1.1.11 - Accepting Contact List requests, you need above vars and the following.
+# As of v1.1.11 - Accepting Contact List requests, you need above vars and the following (these are optional - if not set all requests will be allowed).
 export HUBOT_GTALK_WHITELIST_DOMAINS="foo.com,bar.com,domain.com"
 export HUBOT_GTALK_WHITELIST_USERS="foo@domain.com,bar@domain.com"
 ```

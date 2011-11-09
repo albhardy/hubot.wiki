@@ -26,5 +26,5 @@ The Flowdock adapter requires only 2 environment variables to be set to able to 
 * `heroku ps:scale app=1`
 
 ## Deploy Elsewhere
-* `export HUBOT_FLOWDOCK_EMAIL="email@somewhere"`
-* `export HUBOT_FLOWDOCK_PASSWORD="password"`
+* `export HUBOT_FLOWDOCK_LOGIN_EMAIL="email@somewhere"`
+* `export HUBOT_FLOWDOCK_LOGIN_PASSWORD="password"`

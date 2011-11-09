@@ -1,5 +1,15 @@
 # Flowdock
 
+## Follow the common installation instructions
+See [Hubot on Heroku](https://github.com/github/hubot/wiki/Hubot-on-Heroku).
+
+Before proceeding to steps regarding heroku, you need to add the flowdock npm package as a dependency for your deployable hubot.
+
+    # somewhere in package.json:
+      "dependencies": {
+        "flowdock": "0.2.2",
+        "hubot": "1.1.11",
+
 ## Setting Up Environment Variables
 The Flowdock adapter requires only 2 environment variables to be set to able to use it.
 
@@ -8,7 +18,7 @@ The Flowdock adapter requires only 2 environment variables to be set to able to 
 
 ## Deploy on Heroku
 * `heroku create --stack cedar`
-* ( Start hubit with `-a flowdock`, so for Heroku, Procfile becomes `app: bin/hubot -a flowdock` - commit the file)
+* ( Start hubot with `-a flowdock`, so for Heroku, Procfile becomes `app: bin/hubot -a flowdock` - commit the file)
 * `git push heroku master`
 * `heroku config:add HUBOT_FLOWDOCK_LOGIN_EMAIL="email@somewhere"`
 * `heroku config:add HUBOT_FLOWDOCK_LOGIN_PASSWORD="password"`

@@ -13,8 +13,8 @@ Before proceeding to steps regarding heroku, you need to add the flowdock npm pa
 ## Setting Up Environment Variables
 The Flowdock adapter requires only 2 environment variables to be set to able to use it.
 
-* `HUBOT_FLOWDOCK_EMAIL`
-* `HUBOT_FLOWDOCK_PASSWORD`
+* `HUBOT_FLOWDOCK_LOGIN_EMAIL`
+* `HUBOT_FLOWDOCK_LOGIN_PASSWORD`
 
 ## Deploy on Heroku
 * `heroku create --stack cedar`

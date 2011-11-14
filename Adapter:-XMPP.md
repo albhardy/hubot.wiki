@@ -8,7 +8,8 @@ The XMPP adapter requires only 3 (5 if you need specify server and port) environ
 * `HUBOT_XMPP_PASSWORD`
 * `HUBOT_XMPP_ROOMS`
 
-Optional
+Optional:
+
 * `HUBOT_XMPP_HOST`
 * `HUBOT_XMPP_PORT`
 

@@ -2,11 +2,15 @@ If you want Hubot to reside in your XMPP MUC chatroom, this adapter would be use
 
 ## Setting Up Environment Variables
 
-The XMPP adapter requires only 3 environment variables to be set to able to use it.
+The XMPP adapter requires only 3 (5 if you need specify server and port) environment variables to be set to able to use it.
 
 * `HUBOT_XMPP_USERNAME`
 * `HUBOT_XMPP_PASSWORD`
 * `HUBOT_XMPP_ROOMS`
+
+Optional
+* `HUBOT_XMPP_HOST`
+* `HUBOT_XMPP_PORT`
 
 ### Setting Config Variables on Heroku
 

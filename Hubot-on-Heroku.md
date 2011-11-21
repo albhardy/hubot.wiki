@@ -18,6 +18,8 @@ You should have the following installed and setup.
 2. Un-tar the package within your Download folder. `tar zxvf hubot-*.tar.gz`
 3. Open the downloaded folder in Terminal `cd ~/Downloads/hubot`
 
+**Note: The instructions below only work for the Packaged Downloads from Hubot's git repository.  I.e. they do not work if you simple clone the Hubot repository into a directory and then push that to your heroku app!**
+
 ## Git, Go.
 
 1. Once in the ~/Downloads/hubot folder within Terminal run `git init`
@@ -67,4 +69,3 @@ It may also be useful to restart the Heroku stack, to do this run `heroku restar
 ### Heroku Configuration tip
 
 If you have added the config settings to Heroku via Terminal and you want to double-check that you've added the correctly run `heroku config` in Terminal to display all of your settings.
-

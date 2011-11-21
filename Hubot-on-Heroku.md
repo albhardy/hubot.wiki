@@ -18,7 +18,7 @@ You should have the following installed and setup.
 2. Un-tar the package within your Download folder. `tar zxvf hubot-*.tar.gz`
 3. Open the downloaded folder in Terminal `cd ~/Downloads/hubot`
 
-**Note: The instructions below only work for the Packaged Downloads from Hubot's git repository.  I.e. they do not work if you simple clone the Hubot repository into a directory and then push that to your heroku app!**
+**Note: The instructions only work for the Packaged Downloads from Hubot's git repository.  I.e. they do not work if you simply clone the Hubot repository into a directory and then push that to your heroku app!**
 
 ## Git, Go.
 

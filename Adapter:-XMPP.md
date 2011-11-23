@@ -1,5 +1,7 @@
 If you want Hubot to reside in your XMPP MUC chatroom, this adapter would be useful.
 
+For hubot 2.0, you can get the xmpp connector by using the `hubot-xmpp` package in npm.  This package is also available at http://github.com/markstory/hubot-xmpp.
+
 ## Setting Up Environment Variables
 
 The XMPP adapter requires only 3 (5 if you need specify server and port) environment variables to be set to able to use it.

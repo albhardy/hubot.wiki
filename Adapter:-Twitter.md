@@ -1,3 +1,5 @@
+If you want to use the Twitter Adapter for hubot 2.0, just install it via the npm package hubot-twitter. This package is also available at http://github.com/mathildelemee/hubot-twitter .
+
 ## Extra Dependencies
 
 The Twitter adapter requires oauth so before using install oauth with `npm install oauth`

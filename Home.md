@@ -10,10 +10,11 @@
 * [Flowdock](https://github.com/github/hubot/wiki/Adapter:-Flowdock)
 * GroupMe
 * [HipChat](https://github.com/github/hubot/wiki/Adapter:-HipChat)
-* IRC
+* [IRC](https://github.com/github/hubot/wiki/Adapter:-IRC)
 * Shell
-* Talker
-* Twilio
+* [Talker](https://github.com/github/hubot/wiki/Adapter:-Talkerapp)
+* [Tetalab](https://github.com/github/hubot/wiki/Adapter:-Tetalab)
+* [Twilio](https://github.com/github/hubot/wiki/Adapter:-Twilio)
 * [Twitter](https://github.com/github/hubot/wiki/Adapter:-Twitter)
 * [XMPP](https://github.com/github/hubot/wiki/Adapter:-XMPP)
 * [Gtalk](https://github.com/github/hubot/wiki/Adapter:-Gtalk)

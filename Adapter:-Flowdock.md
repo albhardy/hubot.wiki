@@ -1,4 +1,4 @@
-# Flowdock
+# Adapter: Flowdock
 
 ## Follow the common installation instructions
 See [Hubot on Heroku](https://github.com/github/hubot/wiki/Hubot-on-Heroku).

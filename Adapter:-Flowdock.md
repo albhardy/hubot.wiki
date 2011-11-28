@@ -1,5 +1,9 @@
 # Adapter: Flowdock
 
+## Requirements
+
+* [Flowdock adapter](https://github.com/flowdock/hubot-flowdock.git "Flowdock adapter for Hubot")
+
 ## Follow the common installation instructions
 See [Hubot on Heroku](https://github.com/github/hubot/wiki/Hubot-on-Heroku).
 
@@ -9,6 +13,8 @@ Before proceeding to steps regarding heroku, you need to add the hubot-flowdock 
       "dependencies": {
         "hubot-flowdock": "0.1",
         "hubot": "2.0",
+        ...
+       }
 
 ## Setting Up Environment Variables
 The Flowdock adapter requires only 2 environment variables to be set to able to use it.

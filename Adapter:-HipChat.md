@@ -2,6 +2,8 @@
 
 ### Requirements
 
+[HipChat adapter](https://github.com/hipchat/hubot-hipchat "HipChat adapter for Hubot"): `git clone https://github.com/hipchat/hubot-hipchat.git`
+
 The HipChat adapter requires `node-stringprep` which, in turn, requires `icu-config` to be available in the path. If you're trying to play locally, then you need to install `icu4c`, which, conveniently, homebrew can take care of for you
 
     brew install icu4c

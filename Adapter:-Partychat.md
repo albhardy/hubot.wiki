@@ -1,0 +1,1 @@
+The [partychat-hooks](https://github.com/iangreenleaf/hubot-partychat-hooks) adapter plugs into [Partychat-hooks](http://partychat-hooks.appspot.com/). [Setup instructions here](https://github.com/iangreenleaf/hubot-partychat-hooks#readme).

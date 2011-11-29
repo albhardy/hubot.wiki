@@ -12,6 +12,7 @@
 * GroupMe
 * [HipChat](https://github.com/github/hubot/wiki/Adapter:-HipChat)
 * [IRC](https://github.com/github/hubot/wiki/Adapter:-IRC)
+* [Partychat](https://github.com/github/hubot/wiki/Adapter:-Partychat)
 * Shell
 * [Talker](https://github.com/github/hubot/wiki/Adapter:-Talkerapp)
 * [Tetalab](https://github.com/github/hubot/wiki/Adapter:-Tetalab)

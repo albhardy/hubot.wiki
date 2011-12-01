@@ -16,19 +16,53 @@ But brew will not link any of the utilities, you'll have to do that by hand (in 
 * a hipchat api token for your hubot
 
 ### Setting up
+**Add hubot-hipchat as a dependency in package.json:**
 
-Once you have that set, you'll want to export the necessary path vars.
+    {
+      "name":        "hosted-hubot",
+      "version":     "0.2.0",
+      "author":      "GitHub Inc.",
+      "keywords":    "github hubot campfire bot",
+      "description": "A simple helpful Robot for your Company",
+      "licenses":     [{
+        "type":       "MIT",
+        "url":        "http://github.com/github/hubot/raw/master/LICENSE"
+      }],
+    
+      "repository" : {
+        "type" : "git",
+        "url" : "http://github.com/github/hubot.git"
+      },
+    
+      "dependencies": {
+        "hubot": "2.0.4",
+        "hubot-scripts": "2.0.2",
+        "optparse": "1.0.3",
+        "hubot-hipchat": "1.0.0"
+      }
+    }
+
+**Setup necessary env vars:**
 
 * `HUBOT_HIPCHAT_TOKEN`
   * the sha-soup that your hipchat admin can generate
+  * heroku config:add HUBOT_HIPCHAT_TOKEN="your token here"
 * `HUBOT_HIPCHAT_JID`
   * your hipchat bot's that probably looks like `2313_35124@chat.hipchat.com`
+  * heroku config:add HUBOT_HIPCHAT_JID="2313_35124@chat.hipchat.com"
 * `HUBOT_HIPCHAT_NAME`
-  * the name the bot listens for when being mentioned (i.e. @botty)
+  * the exact full name on the HipChat account for your bot (Example: "Gnomotron Bot")
+  * heroku config:add HUBOT_HIPCHAT_NAME="Gnomotron Bot"
 * `HUBOT_HIPCHAT_PASSWORD`
   * the password you set for your hubot
+  * heroku config:add HUBOT_HIPCHAT_PASSWORD="your password here"
 * `HUBOT_HIPCHAT_ROOMS`
+  * You can leave this blank if you want your bot to join all your rooms, otherwise...
   * a comma separated list of jid/conference rooms that probably looks like `2313_room_name@conf.hipchat.com,2313_other_room@conf.hipchat.com,...`
+
+**Setup your Procfile like so:**
+
+`app: bin/hubot -a hipchat -n "Gnomotron Bot"`
 
 ### That's it
 You should be able to take it from here.

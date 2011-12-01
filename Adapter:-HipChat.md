@@ -8,7 +8,7 @@ The HipChat adapter requires `node-stringprep` which, in turn, requires `icu-con
 
     brew install icu4c
 
-But brew will not link any of the utilities, you'll have to do that by hand (in particular, `icu-config`, which is neede for `node-stringprep` to build correctly (it'll just appear like a broken package otherwise which will be really disturbing))
+But brew will not link any of the utilities, you'll have to do that by hand (in particular, `icu-config`, which is needed for `node-stringprep` to build correctly (it'll just appear like a broken package otherwise which will be really disturbing)). You can link it with brew using `brew link icu4c`.
 
 ### You Need
 

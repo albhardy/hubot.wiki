@@ -7,7 +7,7 @@
 
 ### Misc
 
-* Writing and running Hubot unit tests: [[Testing]]
+* Running and writing Hubot unit tests: [[Testing]]
 * Running Hubot on Windows: [[Hubot-on-Windows]]
 
 ## Hubot Adapters

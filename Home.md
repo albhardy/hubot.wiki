@@ -21,7 +21,7 @@ Adapters are the interface to the service you want your hubot to run on.
 These adapters are ones which are built into the hubot core.
 
 * [Campfire](https://github.com/github/hubot/wiki/Adapter:-Campfire)
-* Shell
+* [Shell](https://github.com/github/hubot/wiki/Adapter:-Shell)
 
 #### Third Party
 

@@ -12,14 +12,25 @@
 
 ## Hubot Adapters
 
+Adapters are the interface to the service you want your hubot to run on.
+
+### Available Adapters
+
+#### Built-in
+
+These adapters are ones which are built into the hubot core.
+
 * [Campfire](https://github.com/github/hubot/wiki/Adapter:-Campfire)
-* Email
+* Shell
+
+#### Third Party
+
+These adapters are ones which are separate packages available with `npm`.
+
 * [Flowdock](https://github.com/github/hubot/wiki/Adapter:-Flowdock)
-* GroupMe
 * [HipChat](https://github.com/github/hubot/wiki/Adapter:-HipChat)
 * [IRC](https://github.com/github/hubot/wiki/Adapter:-IRC)
 * [Partychat](https://github.com/github/hubot/wiki/Adapter:-Partychat)
-* Shell
 * [Talker](https://github.com/github/hubot/wiki/Adapter:-Talkerapp)
 * [Tetalab](https://github.com/github/hubot/wiki/Adapter:-Tetalab)
 * [Twilio](https://github.com/github/hubot/wiki/Adapter:-Twilio)

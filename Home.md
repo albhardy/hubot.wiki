@@ -1,6 +1,12 @@
 ## Getting Started with Hubot
 
-* Deploying Hubot to Heroku: [[Hubot-on-Heroku]]
+### Deploying
+
+* Deploying Hubot onto Heroku [[Deploying-Hubot-onto-Heroku]]
+* Deploying Hubot locally [[Deploying-Hubot-Locally]]
+
+### Misc
+
 * Writing and running Hubot unit tests: [[Testing]]
 * Running Hubot on Windows: [[Hubot-on-Windows]]
 

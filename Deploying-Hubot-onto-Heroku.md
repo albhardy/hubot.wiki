@@ -1,71 +1,151 @@
 # Deploying Hubot onto Heroku
 
-I'm running Hubot on Heroku and didn't understand how to get it setup when I first started. I wanted to write a really simple step by step guide for anyone else having the same trouble (it's really simple, I just found it a little confusing).
+Deploying hubot to Heroku simple once you understand the process. This page is
+going to give you a step by step guide to deploying hubot onto Heroku.
 
-Although I'm running Mac OS X Lion - I'm not going to install node etc. I don't want to test or develop Hubot locally. I just want to do the base minimum to get it going.
+This guide is going to assume that you are deploying a hubot with the Campfire
+adapter.
 
-## Before you start...
+## Requirements
 
 You should have the following installed and setup.
 
-1. [Ruby](http://www.ruby-lang.org/en/)
-2. [Heroku Gem](http://devcenter.heroku.com/articles/heroku-command)
-3. [Git](http://git-scm.com/download)
+* [Git](http://git-scm.com/download)
+* [Ruby](http://www.ruby-lang.org/en/)
+* [Heroku Gem](http://devcenter.heroku.com/articles/heroku-command)
 
-## Get the latest version of Hubot 
+### Get the Latest Version of Hubot
 
-1. Visit https://github.com/github/hubot/downloads and choose the latest package.
-2. Un-tar the package within your Download folder. `tar zxvf hubot-*.tar.gz`
-3. Open the downloaded folder in Terminal `cd ~/Downloads/hubot`
+1. Download the latest version from https://github.com/github/hubot/downloads
+2. Extract the downloaded archive
 
-**Note: The instructions only work for the Packaged Downloads from Hubot's git repository.  I.e. they do not work if you simply clone the Hubot repository into a directory and then push that to your heroku app!**
+**Please note:** these instructions are intended to be used to the downloaded
+packaged version of Hubot which is designed to be deployed to Heroku.
 
-## Git, Go.
+## Creating the Git Repository
 
-1. Once in the ~/Downloads/hubot folder within Terminal run `git init`
-2. Add all files to the git repo `git add .`
-3. Commit the files into the git repo `git commit -m "Initial commit"`
+Before you deploy to Heroku you will need to create a git repository in the
+directory which was extracted from the hubot download.
 
-## Come in Heroku.
+Open a terminal and change to the directory you extracted earlier.
 
-1. Create the heroku app `heroku create --stack cedar`
-2. Push git files to heroku `git push heroku master`
-3. Setup the workers `heroku ps:scale app=1`
-4. Add redis addon `heroku addons:add redistogo:nano`*
+    % cd ~/hubot
 
-      \* This requires a verified heroku account.
+Initialize the directory as a git repository.
 
-## Configuration
+    % git init
 
-You will need the following information before you can configure Hubot to work with Campfire.
-I suggest pasting the info into an empty document ready to paste into Terminal when you're ready.
+Add all the files in the directory to the git repository.
 
-1. Your Hubot campfire API key.
+    % git add .
 
-Create a new user in Campfire called Hubot (or whatever you want your robot to be called, if you change it's name from Hubot you will need to alter some of the code from github).
+Commit the added file to the git repository.
 
-Login as the new user and click 'My Info' in campfire. You should see your API authentication token.
+    % git commit -m "Initial commit"
 
-2. The numerical ID of each Campfire room you want Hubot to be present in.
+If everything went ok, you should see the "Initial commit" when you check the
+log of the repository you should see your new commit.
 
-When logged into Campfire, visit each of the rooms you want to use Hubot it. Look at the URL and you should see a numerical number after the final /. That's the number you need to make a note of.
+    % git log
 
-3. Your Campfire subdomain.
+    commit 1324573424f1feee2310d7e808194a247b44fc16
+    Author: Tom Bell <tomb@tomb.io>
+    Date:   Sun Dec 4 17:38:27 2011 -0500
 
-This one is simple enough, if you login to Campfire with 'domain.campfirenow.com' then you need to make a note of 'domain'. I imagine you already know this though.
+        Initial commit
 
-### Give Heroku your settings.
+## Creating the Heroku Application
 
-1. `heroku config:add HUBOT_CAMPFIRE_TOKEN="..."` Replace the `...` with your Hubot Campfire API token.
-2. `heroku config:add HUBOT_CAMPFIRE_ROOMS="10,123"` Replace the `10` and `123` with your Campfire rooms.
-3. `heroku config:add HUBOT_CAMPFIRE_ACCOUNT="domain"` Replace `domain` with your Campfire subdomain.
+You should have the `heroku` command available if you've installed the heroku
+gem correctly. You can read the
+[Heroku help](http://devcenter.heroku.com/articles/heroku-command) for
+configuring the gem once it's installed.
 
-## Well done. Hubot is now installed on Heroku.
+Create a new Heroku application.
 
-You may, from time to time, need to see what's going wrong with your bot. Simple run `heroku logs` to see your most recent log entries.
+    % heroku create --stack cedar
 
-It may also be useful to restart the Heroku stack, to do this run `heroku restart`.
+This should add a remote to the git repository called `heroku`, push the
+git repository to Heroku.
 
-### Heroku Configuration tip
+    % git push heroku master
 
-If you have added the config settings to Heroku via Terminal and you want to double-check that you've added the correctly run `heroku config` in Terminal to display all of your settings.
+If you want to use the `redis-brain.coffee` you will need to add the Redis to
+Go addon (this requires a verified account).
+
+    % heroku addons:add redistogo:nano
+
+## Configuring the Heroku Application
+
+Hubot requires environment variables to be configured to connect to the service
+that your chosen adapter is for. The process of adding and changing variables
+is the same no matter which adapter you are using. We're going to configure the
+variables needed to connect to Campfire.
+
+You will need to create a new Campfire account for you hubot to connect with.
+You will need three pieces of information before continuing.
+
+### Campfire API Token
+
+This can be found by logging in with your hubot's account click the **My Info**
+link and make a note of the API token.
+
+Then you can add the environment variable.
+
+    % heroku config:add HUBOT_CAMPFIRE_TOKEN="..."
+
+### Campfire Room IDs
+
+If you join the rooms you want your hubot to join will see notice a numerical
+ID for the room in the URL. Make a note of each ID for the rooms you want your
+hubot to join.
+
+Then you can add the room IDs are a comma separate list.
+
+    % heroku config:add HUBOT_CAMPFIRE_ROOMS="123,321"
+
+### Campfire Subdomain
+
+This is simply the first part of the domain you visit for your Campfire
+account. For example if your Campfire was at `hubot.campfirenow.com` your
+subdomain is `hubot`. Make a note of the subdomain.
+
+Then you can add the subdomain environment variable.
+
+    % heroku config:add HUBOT_CAMPFIRE_ACCOUNT="..."
+
+### Other Adapters
+
+You can visit the [hubot wiki](https://github.com/github/hubot/wiki) to find
+the wiki pages of the other available adapters an instructions for configuring
+those for deployment.
+
+## Running the Heroku Application
+
+The final step of deploying is getting the application running. We need to
+scale the process we have told Heroku to run.
+
+    % heroku ps:scale app=1
+
+This will tell Heroku to run 1 of the `app` process type which is described in
+the `Procfile`.
+
+## Debugging Issues
+
+If you come across any issues with the running of your hubot deployed to Heroku
+you will first can to check the logs.
+
+    % heroku logs
+
+This should give any indication of trivial errors such as missing environment
+variables which haven't been configured.
+
+You should also become familiar with restarting the application as well.
+
+    % heroku restart
+
+You can also check the configured environment variables with the following
+command.
+
+    % heroku config
+

@@ -9,6 +9,7 @@
 
 * Running and writing Hubot unit tests: [[Testing]]
 * Running Hubot on Windows: [[Hubot-on-Windows]]
+* Updating from v1 to v2: [[Upgrading-to-v2]]
 
 ## Hubot Adapters
 

@@ -2,6 +2,9 @@
 
 [Flowdock](https://www.flowdock.com/) is a web based collabration and chat app.
 
+You should report any issues or submit any pull requests to the
+[Flowdock adapter](https://github.com/flowdock/hubot-flowdock) rpeository.
+
 ## Getting Started
 
 First you will need to edit the `package.json` for your hubot and add the

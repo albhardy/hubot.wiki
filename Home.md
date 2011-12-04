@@ -3,12 +3,12 @@
 ### Deploying
 
 * Deploying Hubot onto Heroku [[Deploying-Hubot-onto-Heroku]]
-* Deploying Hubot locally [[Deploying-Hubot-Locally]]
+* Deploying Hubot onto UNIX [[Deploying-Hubot-onto-UNIX]]
+* Deploying Hubot onto Windows [[Deploying-Hubot-onto-Windows]]
 
 ### Misc
 
 * Running and writing Hubot unit tests: [[Testing]]
-* Running Hubot on Windows: [[Hubot-on-Windows]]
 * Updating from v1 to v2: [[Upgrading-to-v2]]
 
 ## Hubot Adapters

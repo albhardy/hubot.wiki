@@ -38,7 +38,6 @@ of it.
 
     % heroku config:add HUBOT_FLOWDOCK_LOGIN_PASSWORD="..."
 
-
 ### Configuring the variables on UNIX
 
     % export HUBOT_FLOWDOCK_LOGIN_EMAIL="..."

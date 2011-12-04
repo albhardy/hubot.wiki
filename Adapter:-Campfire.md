@@ -10,6 +10,10 @@ First you will need a Campfire account, you can sign up for
 Next you will need to create an account on Campfire for your Hubot and allow it
 to connect to your rooms.
 
+To use the Campfire adapter you will need to specify `campfire` as the option
+to the `-a` flag when running hubot. If you're deploying to Heroku you will
+need to make sure the `-a` option is followed by `campfire` in the `Procfile`.
+
 ## Configuring the Adapter
 
 The Campfire adapter requires only the following environment variables.

@@ -1,36 +1,51 @@
 # Adapter: Flowdock
 
-## Requirements
+[Flowdock](https://www.flowdock.com/) is a web based collabration and chat app.
 
-* [Flowdock adapter](https://github.com/flowdock/hubot-flowdock.git "Flowdock adapter for Hubot")
+## Getting Started
 
-## Follow the common installation instructions
-See [Hubot on Heroku](https://github.com/github/hubot/wiki/Hubot-on-Heroku).
+First you will need to edit the `package.json` for your hubot and add the
+`hubot-flowdock` adapter dependency.
 
-Before proceeding to steps regarding heroku, you need to add the hubot-flowdock adapter as a npm dependency for your deployable hubot.
+    "dependencies": {
+      "hubot-flowdock": ">= 0.0.1",
+      "hubot": ">= 2.0.0",
+      ...
+    }
 
-    # somewhere in package.json:
-      "dependencies": {
-        "hubot-flowdock": "0.1",
-        "hubot": "2.0",
-        ...
-       }
+Then save the file, and commit the changes to your hubot's git repository.
 
-## Setting Up Environment Variables
-The Flowdock adapter requires only 2 environment variables to be set to able to use it.
+## Configuring the Adapter
+
+The Flowdock adapter requires only the following environment variables.
 
 * `HUBOT_FLOWDOCK_LOGIN_EMAIL`
 * `HUBOT_FLOWDOCK_LOGIN_PASSWORD`
 
-## Deploy on Heroku
-* `heroku create --stack cedar`
-* ( Start hubot with `-a flowdock`, so for Heroku, Procfile becomes `app: bin/hubot -a flowdock` - commit the file)
-* `git push heroku master`
-* `heroku config:add HUBOT_FLOWDOCK_LOGIN_EMAIL="email@somewhere"`
-* `heroku config:add HUBOT_FLOWDOCK_LOGIN_PASSWORD="password"`
-* `heroku addons:add redistogo:nano`
-* `heroku ps:scale app=1`
+### Flowdock Login Email
 
-## Deploy Elsewhere
-* `export HUBOT_FLOWDOCK_LOGIN_EMAIL="email@somewhere"`
-* `export HUBOT_FLOWDOCK_LOGIN_PASSWORD="password"`
+This is the email address of the account which your hubot will be using. Make
+a note of it.
+
+### Flowdock Login Password
+
+This is the password of the account which your hubot will be using. Make a note
+of it.
+
+### Configuring the variables on Heroku
+
+    % heroku config:add HUBOT_FLOWDOCK_LOGIN_EMAIL="..."
+
+    % heroku config:add HUBOT_FLOWDOCK_LOGIN_PASSWORD="..."
+
+
+### Configuring the variables on UNIX
+
+    % export HUBOT_FLOWDOCK_LOGIN_EMAIL="..."
+
+    % export HUBOT_FLOWDOCK_LOGIN_PASSWORD="..."
+
+### Configuring the variables on Windows
+
+Coming soon!
+

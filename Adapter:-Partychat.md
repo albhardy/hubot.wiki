@@ -41,8 +41,8 @@ address including port that hubot will run on as the HTTP endpoint.
 
 ### Configuring the variables on UNIX
 
-    % export HUBOT_POST_ENDPOINT="..."
+    % export HUBOT_POST_ENDPOINT="..."  
 
-### Configuring for bloody Windows
+### Configuring the variables on Windows
 
 Coming soon!

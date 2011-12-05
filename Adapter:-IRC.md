@@ -1,5 +1,8 @@
 IRC is a fairly old protocol for Internet chat.
 
+You should report any issues or submit any pull requests to the
+[IRC adapter](https://github.com/nandub/hubot-irc) rpeository.
+
 ## Getting Started
 
 First you will need to edit the `package.json` for your hubot and add the

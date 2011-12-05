@@ -1,5 +1,3 @@
-# Adapter: Flowdock
-
 [Flowdock](https://www.flowdock.com/) is a web based collabration and chat app.
 
 You should report any issues or submit any pull requests to the

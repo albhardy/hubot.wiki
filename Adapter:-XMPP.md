@@ -1,3 +1,4 @@
+XMPP is the protocol used by [Jabber](http://www.jabber.org/).
 
 You should report any issues or submit any pull requests to the
 [XMPP adapter](https://github.com/markstory/hubot-xmpp) repository.

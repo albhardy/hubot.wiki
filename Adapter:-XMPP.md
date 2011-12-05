@@ -5,8 +5,6 @@ You should report any issues or submit any pull requests to the
 
 ## Getting Started
 
-### Requirements
-
 You will also need to edit the `package.json` for your hubot and add the
 `hubot-xmpp` adapter dependency.
 

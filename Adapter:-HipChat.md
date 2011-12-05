@@ -6,8 +6,6 @@ You should report any issues or submit any pull requests to the
 
 ## Getting Started
 
-### Requirements
-
 The HipChat adapter requires `node-stringprep` which in turn, requires
 `icu-config` to be available in the path. If you're trying to play locally,
 then you need to install `icu4c`, which, conveniently, homebrew can take care

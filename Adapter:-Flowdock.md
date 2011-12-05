@@ -16,6 +16,10 @@ First you will need to edit the `package.json` for your hubot and add the
 
 Then save the file, and commit the changes to your hubot's git repository.
 
+If deploying to Heroku you will need to edit the `Procfile` and change the
+`-a campfire` option to `-a flowdock`. Or if you're deploying locally
+you will need to use `-a flowdock` when running your hubot.
+
 ## Configuring the Adapter
 
 The Flowdock adapter requires only the following environment variables.

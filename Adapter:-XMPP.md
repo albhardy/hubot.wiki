@@ -16,6 +16,10 @@ You will also need to edit the `package.json` for your hubot and add the
 
 Then save the file, and commit the changes to your hubot's git repository.
 
+If deploying to Heroku you will need to edit the `Procfile` and change the
+`-a campfire` option to `-a xmpp`. Or if you're deploying locally
+you will need to use `-a xmpp` when running your hubot.
+
 ## Configuring the Adapter
 
 The XMPP adapter requires only the following environment variables.
@@ -87,4 +91,3 @@ Optional
 ### Configuring the variables on Windows
 
 Coming soon!
-

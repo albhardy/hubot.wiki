@@ -24,7 +24,7 @@ You will also need to edit the `package.json` for your hubot and add the
 `hubot-hipchat` adapter dependency.
 
     "dependencies": {
-      "hubot-flowdock": ">= 0.0.1",
+      "hubot-hipchat": ">= 0.0.1",
       "hubot": ">= 2.0.0",
       ...
     }

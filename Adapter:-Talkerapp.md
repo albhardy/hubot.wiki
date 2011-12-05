@@ -1,6 +1,9 @@
 [Talker](http://talkerapp.com/) is a fast, intuitive and extensible group chat
 web app.
 
+You should report any issues or submit any pull requests to the
+[Talker adapter](https://github.com/unixcharles/hubot-talker) repository.
+
 ## Getting Started
 
 ### Requirements

@@ -1,6 +1,10 @@
 [Partychat-hooks](http://partychat-hooks.appspot.com/) is a service for hooking
 into [Partychat](http://partychapp.appspot.com/).
 
+You should report any issues or submit any pull requests to the
+[Partychat-hooks adapter](https://github.com/iangreenleaf/hubot-partychat-hooks)
+repository.
+
 ## Getting Started
 
 First you will need to edit the `package.json` for your hubot and add the

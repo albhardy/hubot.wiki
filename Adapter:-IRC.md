@@ -1,7 +1,7 @@
 IRC is a fairly old protocol for Internet chat.
 
 You should report any issues or submit any pull requests to the
-[IRC adapter](https://github.com/nandub/hubot-irc) rpeository.
+[IRC adapter](https://github.com/nandub/hubot-irc) repository.
 
 ## Getting Started
 

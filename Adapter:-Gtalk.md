@@ -1,41 +1,84 @@
-If you want Hubot to reside in your Gtalk messenger rather than a chatroom, this adapter would be useful. Adopted well with organizations that use gtalk as an enterprise app for their domain.
+[Gtalk](http://talk.google.com) is the Jabber-based instant messaging service
+provided by Google.
 
-## Setting Up Environment Variables
+You should report any issues or submit any pull requests to the
+[GTalk adapter](#) repository.
 
-The Gtalk adapter requires only 2 environment variables to be set to able to use it.
+## Getting Started
 
-__Hubot v1.1.9 and v1.1.10__
+**Please note** this adapter hasn't been made into an external `npm` pacakge
+yet.
+
+You will also need to edit the `package.json` for your hubot and add the
+`hubot-gtalk` adapter dependency.
+
+    "dependencies": {
+      "hubot-gtalk": ">= 0.0.1",
+      "hubot": ">= 2.0.0",
+      ...
+    }
+
+Then save the file, and commit the changes to your hubot's git repository.
+
+## Configuring the Adapter
+
+The GTalk adapter requires only the following environment variables.
 
 * `HUBOT_GTALK_USERNAME`
 * `HUBOT_GTALK_PASSWORD`
 
-__After v1.1.11__, you have the ability to allow Hubot to automatically accept contact list requests. Prior to this, you had to have contact sharing enabled or log into gmail with Hubot's gmail account and accept requests.
+And the following are optional.
 
 * `HUBOT_GTALK_WHITELIST_DOMAINS`
 * `HUBOT_GTALK_WHITELIST_USERS`
 
-### Setting Config Variables on Heroku
+### GTalk Username
 
-To set these variables on a Hubot deployed to Heroku you can use the following command from the directory of your deployed Hubot.
+This is the username (email) of the account your hubot will use to connect to
+GTalk. Make a note of it.
 
-```
-# Hubot v1.1.9 & v1.1.10
-heroku config:add HUBOT_GTALK_USERNAME="example@domain.com" HUBOT_GTALK_PASSWORD="account password"
+### GTalk Password
 
-# Hubot v1.1.11 or greater
-heroku config:add HUBOT_GTALK_USERNAME="example@domain.com" HUBOT_GTALK_PASSWORD="account password" HUBOT_GTALK_WHITELIST_USERS="foo@domain.com,bar@domain.com" HUBOT_GTALK_WHITELIST_DOMAINS="foo.com,bar.com"
-```
+This is the password of the account your hubot will use to connect to GTalk.
+Make a note of it.
 
-### Setting Config Variables Elsewhere
+### GTalk Whitelist Domains
 
-To set these variables on a Hubot deployed to a UNIX(-like) operating system you can use the following commands.
+This is an optional comma separated list of domain names that hubot will
+automatically accept contact list requests from. Make a note of them if
+required.
 
-```
-# v1.1.9 & v1.1.10
-export HUBOT_GTALK_USERNAME="example@domain.com"
-export HUBOT_GTALK_PASSWORD="account password"
-# As of v1.1.11 - Accepting Contact List requests, you need above vars and the following (these are optional - if not set all requests will be allowed).
-export HUBOT_GTALK_WHITELIST_DOMAINS="foo.com,bar.com,domain.com"
-export HUBOT_GTALK_WHITELIST_USERS="foo@domain.com,bar@domain.com"
-```
+### GTalk Whitelist Users
+
+This is an optional comma separated list of usernames that hubot will
+automatically accept contact list requests from. Make a note of them if
+required.
+
+### Configuring the variables on Heroku
+
+    % heroku config:add HUBOT_GTALK_USERNAME="..."
+
+    % heroku config:add HUBOT_GTALK_PASSWORD="..."
+
+Optional
+
+    % heroku config:add HUBOT_GTALK_WHITELIST_DOMAINS="...,..."
+
+    % heroku config:add HUBOT_GTALK_WHITELIST_USERS="...,..."
+
+### Configuring the variables on UNIX
+
+    % export HUBOT_GTALK_USERNAME="..."
+
+    % export HUBOT_GTALK_PASSWORD="..."
+
+Optional
+
+    % export HUBOT_GTALK_WHITELIST_DOMAINS="...,..."
+
+    % export HUBOT_GTALK_WHITELIST_USERS="...,..."
+
+### Configuring the variables on Windows
+
+Coming soon!
 

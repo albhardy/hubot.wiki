@@ -20,6 +20,10 @@ Then save the file, and commit the changes to your hubot's git repository.
 You will also need to change the process type in the `Procfile` from `app`
 to `web` as Heroku requires this for a HTTP server to listen for requests.
 
+If deploying to Heroku you will need to edit the `Procfile` and change the
+`-a campfire` option to `-a twilio`. Or if you're deploying locally
+you will need to use `-a twilio` when running your hubot.
+
 Once you've deployed your hubot you will need to go back to Twilio and add
 the hostname and port of the HTTP endpoint to Twilio so Twilio can send
 HTTP requests to your Hubot when it receives SMS.
@@ -64,4 +68,3 @@ This is the API token. Make a note of it.
 ### Configuring the variables on Windows
 
 Coming soon!
-

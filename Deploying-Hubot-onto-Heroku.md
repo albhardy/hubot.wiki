@@ -130,6 +130,11 @@ scale the process we have told Heroku to run.
 This will tell Heroku to run 1 of the `app` process type which is described in
 the `Procfile`.
 
+If you're running an adapter that changes the `app` to `web` you need need to
+run the following instead of the above command.
+
+    % heroku ps:scale web=1
+
 ## Debugging Issues
 
 If you come across any issues with the running of your hubot deployed to Heroku

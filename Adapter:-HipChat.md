@@ -1,4 +1,4 @@
-[HipChat](https://www.hipchat.com/) is a supercharged temm collaboration with
+[HipChat](https://www.hipchat.com/) is a supercharged team collaboration with
 group chat and instant messaging web app.
 
 You should report any issues or submit any pull requests to the
@@ -28,6 +28,10 @@ You will also need to edit the `package.json` for your hubot and add the
     }
 
 Then save the file, and commit the changes to your hubot's git repository.
+
+If deploying to Heroku you will need to edit the `Procfile` and change the
+`-a campfire` option to `-a hipchat`. Or if you're deploying locally
+you will need to use `-a hipchat` when running your hubot.
 
 ## Configuring the Adapter
 
@@ -90,4 +94,3 @@ to join. You can leave this blank to have your hubot join every room.
 ### Configuring the variables on Windows
 
 Coming soon!
-

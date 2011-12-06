@@ -9,7 +9,7 @@ You will also need to edit the `package.json` for your hubot and add the
 `hubot-xmpp` adapter dependency.
 
     "dependencies": {
-      "hubot-xmpp": ">= 0.0.1",
+      "hubot-xmpp": ">= 0.0.4",
       "hubot": ">= 2.0.0",
       ...
     }

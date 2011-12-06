@@ -4,7 +4,8 @@ Deploying hubot to Heroku simple once you understand the process. This page is
 going to give you a step by step guide to deploying hubot onto Heroku.
 
 This guide is going to assume that you are deploying a hubot with the Campfire
-adapter.
+adapter. You can use the other adapters instead of the Campfire adapter. Check
+out the wiki pages for the other adapters for configuration options.
 
 ## Requirements
 

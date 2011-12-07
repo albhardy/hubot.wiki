@@ -50,7 +50,7 @@ HipChat account.
 
 ### HipChat JID
 
-This is your hubot's JID which will look something like
+This is your hubot's Jabber ID, it can be found in your [XMPP/Jabber account settings](https://webbynode.hipchat.com/account/xmpp) and will look something like
 `2313_34124@chat.hipchat.com`.
 
 ### HipChat Name

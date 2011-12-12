@@ -35,20 +35,23 @@ a note of it.
 
 ### Talker Rooms
 
-This is a comma separate list of rooms you wish your hubot to join. Make a note
-of them.
+This is a comma separate list of room ids you wish your hubot to join.
+
+You can find the id of a room in the URL.
+
+    https://{domain}.talkerapp.com/rooms/{id}
 
 ### Configuring the variables on Heroku
 
     % heroku config:add HUBOT_TALKER_TOKEN="..."
 
-    % heroku config:add HUBOT_TALKER_ROOMS="...,..."
+    % heroku config:add HUBOT_TALKER_ROOMS="111,222"
 
 ### Configuring the variables on UNIX
 
     % export HUBOT_TALKER_TOKEN="..."
 
-    % export HUBOT_TALKER_ROOMS="...,..."
+    % export HUBOT_TALKER_ROOMS="111,222"
 
 ### Configuring the variables on Windows
 

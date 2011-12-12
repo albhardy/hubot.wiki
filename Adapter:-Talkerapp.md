@@ -10,7 +10,7 @@ You will also need to edit the `package.json` for your hubot and add the
 `hubot-talker` adapter dependency.
 
     "dependencies": {
-      "hubot-talker": ">= 0.0.1",
+      "hubot-talker": ">= 1.0.1",
       "hubot": ">= 2.0.0",
       ...
     }

@@ -2,7 +2,7 @@
 provided by Google.
 
 You should report any issues or submit any pull requests to the
-[GTalk adapter](#) repository.
+[GTalk adapter](https://github.com/atmos/hubot-gtalk) repository.
 
 ## Getting Started
 

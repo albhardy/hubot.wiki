@@ -9,7 +9,7 @@ You will also need to edit the `package.json` for your hubot and add the
 `hubot-twitter` adapter dependency.
 
     "dependencies": {
-      "hubot-twitter": ">= 0.0.1",
+      "hubot-twitter": ">= 2.0.4",
       "hubot": ">= 2.0.0",
       ...
     }

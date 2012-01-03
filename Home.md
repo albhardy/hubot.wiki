@@ -38,3 +38,4 @@ These adapters are ones which are separate packages available with `npm`.
 * [Twitter](https://github.com/github/hubot/wiki/Adapter:-Twitter)
 * [XMPP](https://github.com/github/hubot/wiki/Adapter:-XMPP)
 * [Gtalk](https://github.com/github/hubot/wiki/Adapter:-Gtalk)
+* [Yammer](https://github.com/github/hubot/wiki/Adapter:-Yammer)

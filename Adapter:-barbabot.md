@@ -1,0 +1,1 @@
+Copy of hubot-gtalk (use same options) to use internal chatroom for Tetalab hackerspace.

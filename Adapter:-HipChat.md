@@ -1,8 +1,6 @@
-[HipChat](https://www.hipchat.com/) is a supercharged team collaboration with
-group chat and instant messaging web app.
+[HipChat](https://www.hipchat.com/) is a group chat and instant messaging app for teams.
 
-You should report any issues or submit any pull requests to the
-[HipChat adapter](https://github.com/hipchat/hubot-hipchat) repository.
+**NOTE:** Please see the [HipChat adapter repository](https://github.com/hipchat/hubot-hipchat) to see the latest setup instructions, report any issues, or submit any pull requests.
 
 ## Getting Started
 
@@ -22,7 +20,7 @@ You will also need to edit the `package.json` for your hubot and add the
 `hubot-hipchat` adapter dependency.
 
     "dependencies": {
-      "hubot-hipchat": ">= 0.0.1",
+      "hubot-hipchat": ">= 1.0.2",
       "hubot": ">= 2.0.0",
       ...
     }

@@ -1,4 +1,4 @@
-[Flowdock](https://www.flowdock.com/) is a web based collabration and chat app.
+[Flowdock](https://www.flowdock.com/) is a web based collabration and chat app. It integrates nicely with GitHub, Pivotal Tracker, Twitter, JIRA, Confluence, most CI systems and even email.
 
 You should report any issues or submit any pull requests to the
 [Flowdock adapter](https://github.com/flowdock/hubot-flowdock) repository.

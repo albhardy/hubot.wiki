@@ -67,7 +67,8 @@ Create a new Heroku application.
     % heroku create --stack cedar
 
 This should add a remote to the git repository called `heroku`, push the
-git repository to Heroku.
+git repository to Heroku. (Please note that Heroku expects your code to be
+on the "master" branch.)
 
     % git push heroku master
 
@@ -154,4 +155,3 @@ You can also check the configured environment variables with the following
 command.
 
     % heroku config
-

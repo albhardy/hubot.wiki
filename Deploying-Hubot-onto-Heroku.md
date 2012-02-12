@@ -1,6 +1,6 @@
 # Deploying Hubot onto Heroku
 
-Deploying hubot to Heroku simple once you understand the process. This page is
+Deploying hubot to Heroku is simple once you understand the process. This page is
 going to give you a step by step guide to deploying hubot onto Heroku.
 
 This guide is going to assume that you are deploying a hubot with the Campfire

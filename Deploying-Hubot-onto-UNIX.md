@@ -64,3 +64,35 @@ done
 ```
 
 Make sure the script is executable with `chmod +x /opt/hubot/run` and [run it in a screen session](http://aperiodic.net/screen/quick_reference) so it does not terminate when you close your shell.
+
+***
+If you wish to install a deployable version of Hubot with a working IRC adaptor on a clean install of Centos:
+``` bash
+yum -y install expat-devel
+git clone https://github.com/github/hubot.git
+cd hubot
+npm install
+./bin/hubot -c <destination directory>
+cd <destination directory>
+```
+
+edit package.json and add this line to the dependencies section:
+``` cli
+     "hubot-irc": ">= 0.0.6",
+```
+Then finish building the working hubot as follows:
+``` bash
+npm update
+edit hubot-scripts.json and remove redis.coffee entry if you do not run redis locally.
+chmod +x bin/hubot
+Finally set all the environment variables:
+export HUBOT_IRC_ROOMS="#debug"
+export HUBOT_IRC_SERVER="<your server>"
+export HUBOT_IRC_PASSWORD="<password>"
+export HUBOT_LOG_LEVEL="debug"  # This helps to see what Hubot is doing
+export HUBOT_IRC_DEBUG="true"
+# Finally run:
+./bin/hubot -a irc
+```
+
+Voila!  Hubot is now in your IRC channel and will respond appropriately.  You may also package up <destination directory> and create an RPM for easy deployment elsewhere.

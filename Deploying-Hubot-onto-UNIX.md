@@ -37,33 +37,39 @@ Now we can start Hubot:
 ``` cli
 # /opt/hubot/bin/hubot --name mcfly --adapter campfire
 ```
-### Hubot startup script
-For extra credit, you can use this wrapper script to quickly daemonize Hubot. It will export the necessary environment variables and automatically restart Hubot in the event of failure. This version is written with the Campfire adapter in mind, and I'm storing it in /opt/hubot/run.
-``` bash
-#!/bin/bash
-##
-## Wrapper for Hubot startup
-##
- 
-HUBOT="/opt/hubot/bin/hubot"
-NAME="mcfly"
-ADAPTER="campfire"
-HUBOT_CAMPFIRE_TOKEN="deadbeefdeadbeefdeadbeefdeadbeef"
-HUBOT_CAMPFIRE_ACCOUNT="subdomain"
-HUBOT_CAMPFIRE_ROOMS=8675309
-OPTS="--name ${NAME} --adapter ${ADAPTER}"
- 
-export HUBOT_CAMPFIRE_TOKEN
-export HUBOT_CAMPFIRE_ACCOUNT
-export HUBOT_CAMPFIRE_ROOMS
- 
-until ${HUBOT} ${OPTS}; do
-        echo "Hubot crashed with exit code $?. Restarting." >&2
-        sleep 5
-done
+### Hubot init script
+For extra credit, you can use this upstart script to quickly daemonize Hubot. It will export the necessary environment variables and automatically restart Hubot in the event of failure. This version is written with the Campfire adapter in mind, and for proper use with upstart it should be stored in **/etc/init/hubot.conf**.
+``` upstart
+# hubot
+
+description "Hubot Campfire bot"
+
+start on filesystem or runlevel [2345]
+stop on runlevel [!2345]
+
+# Path to Hubot installation
+env HUBOT_DIR='/opt/hubot/'
+env HUBOT='bin/hubot'
+env ADAPTER='campfire'
+# Name (and local user) to run Hubot as
+env HUBOT_USER='mcfly'
+# httpd listen port
+env PORT='5555'
+
+# Campfire-specific environment variables
+env HUBOT_CAMPFIRE_TOKEN=''
+env HUBOT_CAMPFIRE_ACCOUNT=''
+env HUBOT_CAMPFIRE_ROOMS=''
+
+# Keep the process alive, limit to 5 restarts in 60s
+respawn
+respawn limit 5 60
+
+exec start-stop-daemon --start --chuid ${HUBOT_USER} --chdir ${HUBOT_DIR} \
+  --exec ${HUBOT_DIR}${HUBOT} -- --name ${HUBOT_USER} --adapter ${ADAPTER}
 ```
 
-Make sure the script is executable with `chmod +x /opt/hubot/run` and [run it in a screen session](http://aperiodic.net/screen/quick_reference) so it does not terminate when you close your shell.
+Be sure to add the user specified by **$HUBOT_USER**. In this example, we would run `useradd -s /bin/false mcfly`. From there, you can start Hubot by running `start hubot` from the command-line.
 
 ***
 If you wish to install a deployable version of Hubot with a working IRC adaptor on a clean install of Centos:

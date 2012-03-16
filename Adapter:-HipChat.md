@@ -62,8 +62,7 @@ This is the password for your hubot's HipChat account.
 
 ### HipChat Rooms
 
-This is a comma separated list of JID/conference rooms that you want your hubot
-to join. You can leave this blank to have your hubot join every room.
+This is a comma separated list of room JIDs that you want your bot to join. You can leave this blank or set it to "@All" to have your bot join every room. Room JIDs look like "123_development@conf.hipchat.com" and can be found in the XMPP/Jabber account settings - just add "@conf.hipchat.com" to the end of the room's "XMPP/Jabber Name".
 
 ### Configuring the variables on Heroku
 

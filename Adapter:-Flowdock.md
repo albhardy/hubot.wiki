@@ -24,8 +24,12 @@ you will need to use `-a flowdock` when running your hubot.
 
 The Flowdock adapter requires only the following environment variables.
 
-* `HUBOT_FLOWDOCK_LOGIN_EMAIL`
-* `HUBOT_FLOWDOCK_LOGIN_PASSWORD`
+    HUBOT_FLOWDOCK_LOGIN_EMAIL
+    HUBOT_FLOWDOCK_LOGIN_PASSWORD
+    
+    # Heroku specific: to enable the keep-alive functionality for Hubot > 2.1.4.
+    # More info at https://github.com/github/hubot/pull/270.
+    HEROKU_HOSTNAME
 
 ### Flowdock Login Email
 
@@ -36,6 +40,10 @@ a note of it.
 
 This is the password of the account which your hubot will be using. Make a note
 of it.
+
+### Heroku Hostname
+
+Your Hubot instance's hostname in Heroku.
 
 ### Configuring the variables on Heroku
 

@@ -1,10 +1,12 @@
 ## Installing dependencies
 First, we'll install all of the dependencies necessary to get Hubot up and running. This tutorial is written for Ubuntu, so we'll be using aptitude.
+
 ``` cli
 # apt-get install build-essential libssl-dev git-core redis-server libexpat1-dev
 ```
 
 Now, download, extract, and install Node.js:
+
 ``` cli
 # wget http://nodejs.org/dist/v0.6.9/node-v0.6.9.tar.gz
 # tar xf node-v0.6.9.tar.gz -C /usr/local/src && cd /usr/local/src/node-v0.6.9
@@ -12,11 +14,13 @@ Now, download, extract, and install Node.js:
 ```
 
 And use NPM to install CoffeeScript:
+
 ``` cli
 # npm install -g coffee-script
 ```
 ## Installing Hubot
 We'll be installing Hubot to /opt, but any directory should work.
+
 ``` cli
 # cd /opt
 # git clone git://github.com/github/hubot.git && cd hubot
@@ -27,6 +31,7 @@ And that's pretty much it for the install. See the next sections for more inform
 
 ## Running Hubot
 In order to run Hubot, you may need to export some environment variables for your adapter. See [the rest of the wiki](https://github.com/github/hubot/wiki) for more information. For example, to use the Campfire adapter, we would export the following values:
+
 ``` bash
 export HUBOT_CAMPFIRE_ACCOUNT="Campfire Account Subdomain"
 export HUBOT_CAMPFIRE_TOKEN="API Token for Hubot user"
@@ -34,11 +39,13 @@ export HUBOT_CAMPFIRE_ROOMS="room,ids,separated,by,commas"
 ```
 
 Now we can start Hubot:
+
 ``` cli
 # /opt/hubot/bin/hubot --name mcfly --adapter campfire
 ```
 ### Hubot init script
 For extra credit, you can use this upstart script to quickly daemonize Hubot. It will export the necessary environment variables and automatically restart Hubot in the event of failure. This version is written with the Campfire adapter in mind, and for proper use with upstart it should be stored in **/etc/init/hubot.conf**.
+
 ``` upstart
 # hubot
 
@@ -73,6 +80,7 @@ Be sure to add the user specified by **$HUBOT_USER**. In this example, we would 
 
 ***
 If you wish to install a deployable version of Hubot with a working IRC adaptor on a clean install of Centos:
+
 ``` bash
 yum -y install expat-devel
 git clone https://github.com/github/hubot.git
@@ -83,10 +91,12 @@ cd <destination directory>
 ```
 
 edit package.json and add this line to the dependencies section:
+
 ``` cli
      "hubot-irc": ">= 0.0.6",
 ```
 Then finish building the working hubot as follows:
+
 ``` bash
 npm update
 edit hubot-scripts.json and remove redis.coffee entry if you do not run redis locally.

@@ -87,6 +87,13 @@ variables needed to connect to Campfire.
 You will need to create a new Campfire account for you hubot to connect with.
 You will need three pieces of information before continuing.
 
+You will need to set a configuration variable if you are hosting on the free
+Heroku plan.
+
+    % heroku config:add HEROKU_URL http://soothing-mists-4567.herokuapp.com
+
+Where the URL is your Heroku apps URL.
+
 ### Campfire API Token
 
 This can be found by logging in with your hubot's account click the **My Info**

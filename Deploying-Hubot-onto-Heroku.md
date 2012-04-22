@@ -90,7 +90,7 @@ You will need three pieces of information before continuing.
 You will need to set a configuration variable if you are hosting on the free
 Heroku plan.
 
-    % heroku config:add HEROKU_URL http://soothing-mists-4567.herokuapp.com
+    % heroku config:add HEROKU_URL=http://soothing-mists-4567.herokuapp.com
 
 Where the URL is your Heroku apps URL.
 

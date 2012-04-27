@@ -1,1 +1,27 @@
-Coming soon!
+# Deploying Hubot onto Windows
+
+This page is going to give you a step by step guide to deploying hubot onto Windows.
+
+## Requirements
+
+You should have the following installed and setup.
+
+* [nodejs 0.6.15](http://nodejs.org/dist/v0.6.15/node-v0.6.15.msi)
+
+### Get the Latest Version of Hubot using npm
+
+From PowerShell prompt
+
+    % mkdir Hubot
+    % cd .\Hubot
+
+then install hubot using npm
+
+    % npm install hubot
+    % cd .\node_modules\hubot
+
+and finally start hubot
+
+    % node .\node_modules\coffee-script\bin\coffee .\bin\hubot
+
+Thats it!

@@ -6,7 +6,7 @@ You should report any issues or submit any pull requests to the
 
 ## Getting Started
 
-**Please note** this adapter hasn't been made into an external `npm` pacakge
+**Please note** this adapter hasn't been made into an external `npm` package
 yet.
 
 You will also need to edit the `package.json` for your hubot and add the

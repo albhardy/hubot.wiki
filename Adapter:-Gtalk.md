@@ -35,6 +35,7 @@ And the following are optional.
 
 * `HUBOT_GTALK_WHITELIST_DOMAINS`
 * `HUBOT_GTALK_WHITELIST_USERS`
+* `HUBOT_GTALK_REGEXP_TRANSFORMATIONS`
 
 ### GTalk Username
 
@@ -57,6 +58,15 @@ required.
 This is an optional comma separated list of usernames that hubot will
 automatically accept contact list requests from. Make a note of them if
 required.
+
+### GTalk RegExp Transformations on Messages
+
+Add ability to transform messages using regexp. Format is: `regexp|replacement`. Example:
+
+```
+HUBOT_GTALK_REGEXP_TRANSFORMATIONS=".?: ?(.)|\$1"
+```
+
 
 ### Configuring the variables on Heroku
 

@@ -61,7 +61,7 @@ required.
 
 ### GTalk RegExp Transformations on Messages
 
-Add ability to transform messages using regexp. Format is: `regexp|replacement`. Example:
+Adds ability to transform messages using regexp. Format is: `regexp|replacement`. Example:
 
 ```
 HUBOT_GTALK_REGEXP_TRANSFORMATIONS=".?: ?(.)|\$1"

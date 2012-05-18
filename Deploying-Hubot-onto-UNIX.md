@@ -2,15 +2,15 @@
 First, we'll install all of the dependencies necessary to get Hubot up and running. This tutorial is written for Ubuntu, so we'll be using aptitude.
 
 ``` cli
-# apt-get install build-essential libssl-dev git-core redis-server libexpat1-dev
+apt-get install build-essential libssl-dev git-core redis-server libexpat1-dev
 ```
 
 Now, download, extract, and install Node.js:
 
 ``` cli
-# wget http://nodejs.org/dist/v0.6.9/node-v0.6.9.tar.gz
-# tar xf node-v0.6.9.tar.gz -C /usr/local/src && cd /usr/local/src/node-v0.6.9
-# ./configure && make && make install
+wget http://nodejs.org/dist/v0.6.9/node-v0.6.9.tar.gz
+tar xf node-v0.6.9.tar.gz -C /usr/local/src && cd /usr/local/src/node-v0.6.9
+./configure && make && make install
 ```
 
 And use NPM to install CoffeeScript:

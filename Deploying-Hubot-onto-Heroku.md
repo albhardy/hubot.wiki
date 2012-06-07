@@ -92,7 +92,7 @@ Heroku plan.
 
     % heroku config:add HEROKU_URL=http://soothing-mists-4567.herokuapp.com
 
-Where the URL is your Heroku apps URL.
+Where the URL is your Heroku app's URL.
 
 ### Campfire API Token
 

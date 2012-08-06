@@ -1,4 +1,4 @@
-[Yammer](https://yammer.com) is a social network site from companies.
+[Yammer](https://yammer.com) is a social network site for companies.
 
 You should report any issues or submit any pull requests to the
 [Yammer adapter](https://github.com/athieriot/hubot-yammer) repository.

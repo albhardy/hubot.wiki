@@ -25,7 +25,7 @@ you will need to use `-a gtalk` when running your hubot.
 
 The GTalk adapter requires only the following environment variables.
 
-* `HUBOT_GTALK_USERNAME`
+* `HUBOT_GTALK_USERNAME` (Should be full email address, e. g. octodog@gmail.com)
 * `HUBOT_GTALK_PASSWORD`
 
 And the following are optional.

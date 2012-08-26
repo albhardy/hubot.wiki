@@ -40,3 +40,5 @@ These adapters are ones which are separate packages available with `npm`.
 * [Gtalk](https://github.com/github/hubot/wiki/Adapter:-Gtalk)
 * [Yammer](https://github.com/github/hubot/wiki/Adapter:-Yammer)
 * [Skype](https://github.com/netpro2k/hubot-skype)
+
+test

@@ -75,4 +75,23 @@ token secret as the user you created the app under. Make a note of it.
 
 ### Configuring the variables on Windows
 
-Coming soon!
+Using PowerShell for the current session
+
+    % Set-Item -path env:HUBOT_TWITTER_KEY -value ("...")
+
+    % Set-Item -path env:HUBOT_TWITTER_SECRET -value ("...")
+
+    % Set-Item -path env:HUBOT_TWITTER_TOKEN -value ("...")
+
+    % Set-Item -path env:HUBOT_TWITTER_TOKEN_SECRET -value ("...")
+
+Using the Command Prompt for the current session
+
+   % SET HUBOT_TWITTER_KEY="..."
+
+   % SET HUBOT_TWITTER_SECRET="..."
+etc.
+
+To set them permanently, right click on `Computer` in Explorer, then click `Properties`, `Advanced System Settings` and then the `Environment Variables` button in the lower right corner.
+
+_Alternatively_, use a command line program like [SETX](http://technet.microsoft.com/en-us/library/cc755104(v=ws.10).aspx), which can also be run remotely. SETX has the ability to remotely set environment variables too. This method has been tested on Windows 8 Pro RTM.

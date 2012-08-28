@@ -87,9 +87,9 @@ Using PowerShell for the current session
 
 Using the Command Prompt for the current session
 
-   % SET HUBOT_TWITTER_KEY="..."
+    % SET HUBOT_TWITTER_KEY="..."
 
-   % SET HUBOT_TWITTER_SECRET="..."
+    % SET HUBOT_TWITTER_SECRET="..."
 etc.
 
 To set them permanently, right click on `Computer` in Explorer, then click `Properties`, `Advanced System Settings` and then the `Environment Variables` button in the lower right corner.

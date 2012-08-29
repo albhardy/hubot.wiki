@@ -64,7 +64,7 @@ configuring the gem once it's installed.
 
 Create a new Heroku application.
 
-    % heroku create --stack cedar
+    % heroku create
 
 This should add a remote to the git repository called `heroku`, push the
 git repository to Heroku. (Please note that Heroku expects your code to be
@@ -76,6 +76,8 @@ If you want to use the `redis-brain.coffee` you will need to add the Redis to
 Go addon (this requires a verified account).
 
     % heroku addons:add redistogo:nano
+
+(please note that the `nano` plan does not include persistence)
 
 ## Configuring the Heroku Application
 
@@ -134,15 +136,10 @@ those for deployment.
 The final step of deploying is getting the application running. We need to
 scale the process we have told Heroku to run.
 
-    % heroku ps:scale app=1
-
-This will tell Heroku to run 1 of the `app` process type which is described in
-the `Procfile`.
-
-If you're running an adapter that changes the `app` to `web` you need need to
-run the following instead of the above command.
-
     % heroku ps:scale web=1
+
+This will tell Heroku to run 1 of the `web` process type which is described in
+the `Procfile`.
 
 ## Debugging Issues
 

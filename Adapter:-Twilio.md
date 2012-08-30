@@ -2,7 +2,7 @@
 telephony application.
 
 You should report any issues or submit any pull requests to the
-[Twilio adapter](https://github.com/tombell/hubot-twilio) repository.
+[Twilio adapter](https://github.com/egparedes/hubot-twilio) repository.
 
 ## Getting Started
 

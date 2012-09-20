@@ -33,6 +33,7 @@ And the following are optional.
 * `HUBOT_IRC_PORT`
 * `HUBOT_IRC_PASSWORD`
 * `HUBOT_IRC_NICKSERV_PASSWORD`
+* `HUBOT_IRC_NICKSERV_USERNAME`
 * `HUBOT_IRC_SERVER_FAKE_SSL`
 * `HUBOT_IRC_UNFLOOD`
 * `HUBOT_IRC_DEBUG`
@@ -68,6 +69,11 @@ note of it if required.
 
 This is the optional Nickserv password if your hubot is using a nick registered
 with Nickserv on the IRC server. Make a note of it if required.
+
+### IRC Nickserv Username
+
+This is the optional Nickserv username if your hubot is using a nick registered
+with Nickserv on the IRC server, e.g. `/msg NickServ identify <username> <password>`.
 
 ### IRC Server Fake SSL
 

@@ -148,8 +148,6 @@ Optional
 
 From Powershell:
 
-    setx HUBOT_CAMPFIRE_TOKEN "..." /m
+    setx HUBOT_IRC_SERVER "..." /m
 
-    setx HUBOT_CAMPFIRE_ROOMS "123,321" /m 
-
-    setx HUBOT_CAMPFIRE_ACCOUNT "..." /m
+    setx HUBOT_IRC_ROOMS "#foo,#bar" /m

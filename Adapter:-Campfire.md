@@ -57,4 +57,4 @@ subdomain is `hubot`. Make a note of the subdomain.
 
 ### Configuring the variables on Windows
 
-In Windows, open `Control Panel » System » Advanced » Environment Variables`.  Under `System variables` click `New...` then enter the `Variable name` and `Variable value`.  You will have to set each variables one at a time.
+In Windows, open `Control Panel » System » Advanced » Environment Variables`.  Under `System variables` click `New...` then enter the `Variable name` and `Variable value`.  You will have to set each variable one at a time.

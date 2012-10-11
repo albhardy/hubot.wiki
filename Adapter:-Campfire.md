@@ -59,8 +59,8 @@ subdomain is `hubot`. Make a note of the subdomain.
 
 From Powershell:
 
-    setx HUBOT_CAMPFIRE_TOKEN="..." /m
+    setx HUBOT_CAMPFIRE_TOKEN "..." /m
 
-    setx HUBOT_CAMPFIRE_ROOMS="123,321" /m 
+    setx HUBOT_CAMPFIRE_ROOMS "123,321" /m 
 
-    setx HUBOT_CAMPFIRE_ACCOUNT="..." /m
+    setx HUBOT_CAMPFIRE_ACCOUNT "..." /m

@@ -73,7 +73,7 @@ respawn
 respawn limit 5 60
 
 exec start-stop-daemon --start --chuid ${HUBOT_USER} --chdir ${HUBOT_DIR} \
-  --exec ${HUBOT_DIR}${HUBOT} -- --name ${HUBOT_USER} --adapter ${ADAPTER}
+  --exec ${HUBOT_DIR}${HUBOT} -- --name ${HUBOT_USER} --adapter ${ADAPTER}  >> /var/log/hubot.log 2>&1
 ```
 
 Be sure to add the user specified by **$HUBOT_USER**. In this example, we would run `useradd -s /bin/false mcfly`. From there, you can start Hubot by running `start hubot` from the command-line.

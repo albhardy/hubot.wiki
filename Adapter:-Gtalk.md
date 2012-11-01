@@ -89,6 +89,14 @@ Optional
 
     % export HUBOT_GTALK_WHITELIST_USERS="...,..."
 
-### Configuring the variables on Windows
+### Troubleshooting
 
-Coming soon!
+#### StringPrep errors
+
+If you see something like this:
+
+```
+Cannot load StringPrep-0.1.0 bindings. You may need to `npm install node-stringprep'
+```
+
+don’t worry—StringPrep is optional for `hubot-gtalk`.

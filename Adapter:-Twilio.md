@@ -30,7 +30,7 @@ HTTP requests to your Hubot when it receives SMS.
 
 ## Configuring the Adapter
 
-The Flowdock adapter requires only the following environment variables.
+The Twilio adapter requires only the following environment variables.
 
 * `HUBOT_SMS_FROM`
 * `HUBOT_SMS_SID`

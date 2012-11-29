@@ -31,7 +31,7 @@ Edit the `package.json` and change the version of the hubot dependency to `>= 2.
 }
 ```
 
-Commit the changes and push back up to Heroku and you're Hubot should function as normal.
+Commit the changes and push back up to Heroku and your Hubot should function as normal.
 
 ## Using another adapter
 
@@ -63,4 +63,4 @@ If you're using a non-Campfire adapter, the new adapter changes are going to aff
 }
 ```
 
-Then you will need to make sure the `Procfile` `-a` option is the name of the adapter without the `hubot-` part. For example if I were using the `hubot-partychat-hooks` adapter my `Procfile` would have `-a partychat-hooks` as the adapter. If you are having issues using an adapter please fill an issue on the adapter's repository. Once you've committed the changes you can push back to Heroku and hopefully you're Hubot will be alive and kickin'.
+Then you will need to make sure the `Procfile` `-a` option is the name of the adapter without the `hubot-` part. For example if I were using the `hubot-partychat-hooks` adapter my `Procfile` would have `-a partychat-hooks` as the adapter. If you are having issues using an adapter please fill an issue on the adapter's repository. Once you've committed the changes you can push back to Heroku and hopefully your Hubot will be alive and kickin'.

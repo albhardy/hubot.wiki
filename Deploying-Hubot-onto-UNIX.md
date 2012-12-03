@@ -44,7 +44,7 @@ Now we can start Hubot:
 # /opt/hubot/bin/hubot --name mcfly --adapter campfire
 ```
 ### Hubot init script
-For extra credit, you can use this upstart script to quickly daemonize Hubot. It will export the necessary environment variables and automatically restart Hubot in the event of failure. This version is written with the Campfire adapter in mind, and for proper use with upstart it should be stored in **/etc/init/hubot.conf**.
+For extra credit, you can use this upstart script to quickly daemonize Hubot. It will export the necessary environment variables and automatically restart Hubot in the event of failure. This version is written with the Campfire adapter in mind, and for proper use with upstart it should be stored in **/etc/init/hubot.conf**. ([A similar script was created for CentOS 6](https://github.com/parkr/centos-bootstrap/blob/master/support/hubot.conf)).
 
 ``` upstart
 # hubot

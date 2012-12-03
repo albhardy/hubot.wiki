@@ -5,6 +5,12 @@ First, we'll install all of the dependencies necessary to get Hubot up and runni
 apt-get install build-essential libssl-dev git-core redis-server libexpat1-dev
 ```
 
+If you're using Yellowdog Updater Modified (`yum`), do this:
+
+```cli
+yum install openssl openssl-devel openssl-static crypto-utils expat expat-devel git
+```
+
 Now, download, extract, and install Node.js:
 
 ``` cli
@@ -18,6 +24,7 @@ And use NPM to install CoffeeScript:
 ``` cli
 # npm install -g coffee-script
 ```
+
 ## Installing Hubot
 We'll be installing Hubot to /opt, but any directory should work.
 

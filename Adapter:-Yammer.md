@@ -53,7 +53,7 @@ Install nyam
 
     npm install nyam -g
 
-__Warning__: Actually, nyam need a 0.4.x version of node.js. You may want to look at [nvm](https://github.com/creationix/nvm)
+__Warning__: Actually, nyam needs a 0.4.x version of node.js. You may want to look at [nvm](https://github.com/creationix/nvm)
 
 To override nyam configuration with your own app keys create the following file:
 

@@ -14,23 +14,27 @@ You should have the following installed and setup.
 * [Git](http://git-scm.com/download)
 * [Ruby](http://www.ruby-lang.org/en/)
 * [Heroku Gem](http://devcenter.heroku.com/articles/heroku-command)
+* [Node](http://nodejs.org/download/)
 
 ### Get the Latest Version of Hubot
 
-1. Download the latest version from https://github.com/github/hubot/downloads
+1. Download the latest version from https://github.com/github/hubot/archive/master.zip
 2. Extract the downloaded archive
+3. Open a terminal to the extracted directory, and do this:
 
-**Please note:** these instructions are intended to be used to the downloaded
+```sh
+% npm install
+% make package
+% cd hubot
+```
+
+This will generate a
 packaged version of Hubot which is designed to be deployed to Heroku.
 
 ## Creating the Git Repository
 
 Before you deploy to Heroku you will need to create a git repository in the
 directory which was extracted from the hubot download.
-
-Open a terminal and change to the directory you extracted earlier.
-
-    % cd ~/hubot
 
 Initialize the directory as a git repository.
 

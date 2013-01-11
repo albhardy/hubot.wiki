@@ -6,11 +6,6 @@
 * Deploying Hubot onto UNIX [[Deploying-Hubot-onto-UNIX]]
 * Deploying Hubot onto Windows [[Deploying-Hubot-onto-Windows]]
 
-### Misc
-
-* Running and writing Hubot unit tests: [[Testing]]
-* Updating from v1 to v2: [[Upgrading-to-v2]]
-
 ## Hubot Adapters
 
 Adapters are the interface to the service you want your hubot to run on.

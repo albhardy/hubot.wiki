@@ -4,9 +4,8 @@ This page is going to give you a step by step guide to deploying hubot onto Wind
 
 ## Requirements
 
-You should have one of the following version of nodejs installed and setup.
+You should have one of the following version or higher of node installed and setup.
 
-* [nodejs 0.6.15](http://nodejs.org/dist/v0.6.15/node-v0.6.15.msi)
 * [nodejs 0.8.2](http://nodejs.org/dist/v0.8.2/node-v0.8.2-x86.msi)
 
 ### Get the Latest Version of Hubot using npm

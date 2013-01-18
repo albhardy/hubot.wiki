@@ -14,8 +14,8 @@ yum install openssl openssl-devel openssl-static crypto-utils expat expat-devel 
 Now, download, extract, and install Node.js:
 
 ``` cli
-wget http://nodejs.org/dist/v0.6.9/node-v0.6.9.tar.gz
-tar xf node-v0.6.9.tar.gz -C /usr/local/src && cd /usr/local/src/node-v0.6.9
+wget http://nodejs.org/dist/v0.8.17/node-v0.8.17.tar.gz
+tar xf node-v0.8.17.tar.gz -C /usr/local/src && cd /usr/local/src/node-v0.8.17
 ./configure && make && make install
 ```
 

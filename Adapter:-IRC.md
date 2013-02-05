@@ -26,10 +26,10 @@ The IRC adapter requires only the following environment variables.
 
 * `HUBOT_IRC_SERVER`
 * `HUBOT_IRC_ROOMS`
+* `HUBOT_IRC_NICK`
 
 And the following are optional.
 
-* `HUBOT_IRC_NICK`
 * `HUBOT_IRC_PORT`
 * `HUBOT_IRC_PASSWORD`
 * `HUBOT_IRC_NICKSERV_PASSWORD`

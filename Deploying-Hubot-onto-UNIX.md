@@ -1,5 +1,5 @@
 ## Installing dependencies
-First, we'll install all of the dependencies necessary to get Hubot up and running. This tutorial is written for Ubuntu, so we'll be using aptitude.
+First, we'll install all of the dependencies necessary to get Hubot up and running. This tutorial is written for Ubuntu, so we'll be using apt-get.
 
 ``` cli
 apt-get install build-essential libssl-dev git-core redis-server libexpat1-dev

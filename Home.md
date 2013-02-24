@@ -36,3 +36,7 @@ These adapters are ones which are separate packages available with `npm`.
 * [Yammer](https://github.com/github/hubot/wiki/Adapter:-Yammer)
 * [Skype](https://github.com/netpro2k/hubot-skype)
 * [Jabbr](https://github.com/smoak/hubot-jabbr)
+
+#### Writing your own adapter
+
+The best place to start is `src/adapter.coffee`, and inheriting from `Adapter`. There is not as much documentation as could exist, so it is worth reviewing existing adapters as well as how hubot internally uses an adpater.

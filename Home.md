@@ -36,6 +36,7 @@ These adapters are ones which are separate packages available with `npm`.
 * [Yammer](https://github.com/github/hubot/wiki/Adapter:-Yammer)
 * [Skype](https://github.com/netpro2k/hubot-skype)
 * [Jabbr](https://github.com/smoak/hubot-jabbr)
+* [iMessage](https://github.com/github/hubot/wiki/Adapter:-iMessage)
 
 #### Writing your own adapter
 

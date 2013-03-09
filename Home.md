@@ -1,3 +1,5 @@
+**PLEASE NOTE A LOT OF THIS DOCUMENTATION IS OUT OF DATE, OR INCORRECT DUE TO EDITS**
+
 ## Getting Started with Hubot
 
 ### Deploying

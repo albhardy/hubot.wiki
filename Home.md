@@ -40,6 +40,8 @@ These adapters are ones which are separate packages available with `npm`.
 * [Jabbr](https://github.com/smoak/hubot-jabbr)
 * [iMessage](https://github.com/github/hubot/wiki/Adapter:-iMessage)
 
-#### Writing your own adapter
+#### Writing Your Own Adapter
 
-The best place to start is `src/adapter.coffee`, and inheriting from `Adapter`. There is not as much documentation as could exist, so it is worth reviewing existing adapters as well as how hubot internally uses an adpater.
+The best place to start is `src/adapter.coffee`, and inheriting from `Adapter`.
+There is not as much documentation as could exist, so it is worth reviewing
+existing adapters as well as how hubot internally uses an adpater.

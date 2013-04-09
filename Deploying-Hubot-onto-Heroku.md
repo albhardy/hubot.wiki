@@ -18,14 +18,11 @@ You should have the following installed and setup.
 
 ### Get the Latest Version of Hubot
 
-1. Download the latest version from https://github.com/github/hubot/archive/master.zip
-2. Extract the downloaded archive
-3. Open a terminal to the extracted directory, and do this:
-
 ```sh
-% npm install
-% make package
+% npm install -g hubot
+% hubot --create ./hubot
 % cd hubot
+% chmod +x bin/hubot
 ```
 
 This will generate a

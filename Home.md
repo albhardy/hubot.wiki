@@ -39,6 +39,7 @@ These adapters are ones which are separate packages available with `npm`.
 * [Skype](https://github.com/netpro2k/hubot-skype)
 * [Jabbr](https://github.com/smoak/hubot-jabbr)
 * [iMessage](https://github.com/github/hubot/wiki/Adapter:-iMessage)
+* [Hall](https://github.com/Hall/hubot-hall)
 
 #### Writing Your Own Adapter
 

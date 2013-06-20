@@ -19,7 +19,7 @@ You should have the following installed and setup.
 ### Get the Latest Version of Hubot
 
 ```sh
-% npm install -g hubot coffee-script
+% npm install -g hubot@2.5.4 coffee-script
 % hubot --create ./hubot
 % cd hubot
 % chmod +x bin/hubot

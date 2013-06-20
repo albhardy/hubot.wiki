@@ -1,5 +1,7 @@
 **PLEASE NOTE A LOT OF THIS DOCUMENTATION IS OUT OF DATE, OR INCORRECT DUE TO EDITS**
 
+We're working on converting the wiki docs into a set of documentation in the repo https://github.com/github/hubot/tree/wiki-to-docs
+
 ## Getting Started with Hubot
 
 ### Deploying

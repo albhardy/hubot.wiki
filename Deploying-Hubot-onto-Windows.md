@@ -17,7 +17,7 @@ From PowerShell prompt
 
 then install hubot using npm
 
-    % npm install hubot
+    % npm install hubot@2.5.4
     % cd .\node_modules\hubot
 
 and finally start hubot

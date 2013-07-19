@@ -1,3 +1,6 @@
+**The wiki page is being deprecated of in-repository documentation, see [nandub/hubot-irc#87](https://github.com/nandub/hubot-irc/issues/87)**
+
+
 IRC is a fairly old protocol for Internet chat.
 
 You should report any issues or submit any pull requests to the

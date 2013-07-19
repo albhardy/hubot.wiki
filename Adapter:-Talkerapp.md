@@ -1,3 +1,5 @@
+**This page is deprecated in favor of documentation in the adapter's README, see [unixcharles/hubot-talker#34](https://github.com/unixcharles/hubot-talker/pull/13)**
+
 [Talker](http://talkerapp.com/) is a fast, intuitive and extensible group chat
 web app.
 

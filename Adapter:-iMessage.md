@@ -1,3 +1,5 @@
+**This page is being deprecated in favor of the [adapter's README](https://github.com/lazerwalker/hubot-imessage), see [lazerwalker/hubot-imessage#1](https://github.com/lazerwalker/hubot-imessage/issues/1)**
+
 [iMessage](https://www.apple.com/ios/messages/) is Apple's proprietary instant message service.
 
 You should report any issues or submit any pull requests to the

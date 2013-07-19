@@ -1,3 +1,5 @@
+**This page is deprecated in favor of documentation in the adapter's README, see [flowdock/hubot-flowdock#34](https://github.com/flowdock/hubot-flowdock/pull/34)**
+
 [Flowdock](https://www.flowdock.com/) is a web based collabration and chat app. It integrates nicely with GitHub, Pivotal Tracker, Twitter, JIRA, Confluence, most CI systems and even email.
 
 You should report any issues or submit any pull requests to the
@@ -60,4 +62,3 @@ Your Hubot instance's hostname in Heroku.
 ### Configuring the variables on Windows
 
 Coming soon!
-

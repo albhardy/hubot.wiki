@@ -1,3 +1,5 @@
+**This page is deprecated in favor of documentation in the adapter's README, see [atmos/hubot-gtalk#33](https://github.com/atmos/hubot-gtalk/pull/33)**
+
 [Gtalk](http://talk.google.com) is the Jabber-based instant messaging service
 provided by Google.
 

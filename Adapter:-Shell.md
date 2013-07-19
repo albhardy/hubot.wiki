@@ -1,14 +1,3 @@
-The shell adapter is an adapter that provides a simple REPL for interacting
-with a hubot locally. It is useful for testing scripts before deploying them.
+**The wiki has been removed in favor of in-repository documentation**
 
-## Getting Started
-
-To use the shell adapter you can simply omit the `-a` option when running
-hubot
-
-    % bin/hubot
-
-## Configuring the Adapter
-
-The shell adapter doesn't require any configuration.
-
+Please see [docs/adapters/shell.md](https://github.com/github/hubot/blob/master/docs/adapters/shell.md) instead.

@@ -1,1 +1,1 @@
-[Hubot XMPP](https://github.com/markstory/hubot-xmpp)
+**This page has been removed in favor of the [adapter's README](https://github.com/markstory/hubot-xmpp)**

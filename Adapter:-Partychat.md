@@ -1,3 +1,5 @@
+**The wiki page is being deprecated of in-repository documentation, see [iangreenleaf/hubot-partychat-hooks#6](https://github.com/iangreenleaf/hubot-partychat-hooks/issues/6)**
+
 [Partychat-hooks](http://partychat-hooks.appspot.com/) is a service for hooking
 into [Partychat](http://partychapp.appspot.com/).
 

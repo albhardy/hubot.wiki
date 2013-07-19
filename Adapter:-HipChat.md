@@ -1,3 +1,5 @@
+**This page is being deprecated in favor of the [adapter's README](https://github.com/hipchat/hubot-hipchat), see [hipchat/hubot-hipchat#125](https://github.com/hipchat/hubot-hipchat/issues/125)**
+
 [HipChat](https://www.hipchat.com/) is a group chat and instant messaging app for teams.
 
 **NOTE:** Please see the [HipChat adapter repository](https://github.com/hipchat/hubot-hipchat) to see the latest setup instructions, report any issues, or submit any pull requests.

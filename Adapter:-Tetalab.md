@@ -1,5 +1,1 @@
-## Requirements
-
-* [Tetalab adapter](https://github.com/alx/hubot-tetalab "Tetalab adapter for Hubot")
-
-Tetalab adapter details...
+**This page has been removed in favor of the [adapter's README](https://github.com/alx/hubot-tetalab)**

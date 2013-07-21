@@ -1,1 +1,1 @@
-**This page is removed in favor of documentation in the [adapter's README](https://github.com/unixcharles/hubot-talker)
+**This page is removed in favor of documentation in the [adapter's README](https://github.com/unixcharles/hubot-talker)**

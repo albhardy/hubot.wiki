@@ -1,1 +1,1 @@
-**This page is deprecated in favor of documentation in the [adapter's README](https://github.com/atmos/hubot-gtalk/)**
+**This page has been removed in favor of documentation in the [adapter's README](https://github.com/atmos/hubot-gtalk/)**

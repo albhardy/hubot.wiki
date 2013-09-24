@@ -1,3 +1,3 @@
 **The wiki has been removed in favor of in-repository documentation**
 
-Please see [docs/deploying/unix.md](https://github.com/github/hubot/blob/master/docs/adapters/unix.md) instead.
+Please see [docs/deploying/unix.md](https://github.com/github/hubot/blob/master/docs/deploying/unix.md) instead.
